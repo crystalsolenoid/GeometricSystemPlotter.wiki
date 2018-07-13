@@ -23,6 +23,8 @@ snakeshape = {@constant_curvature_1;@constant_curvature_2};
 [x,y] = ndgrid([-1, 1]);
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
+![alt text](https://github.com/crystalsolenoid/GeometricSystemPlotter/blob/patch-1/Wiki/illustrateShapespace/ex1.jpg)
+
 discrete joint
 ```matlab
 snakeshape = {@discrete_joint_1;@discrete_joint_2};
