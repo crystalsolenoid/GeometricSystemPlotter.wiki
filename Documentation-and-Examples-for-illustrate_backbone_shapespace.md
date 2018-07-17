@@ -1,4 +1,9 @@
-## Contents
+## Introduction
+The function illustrate_backbone_shapespace.m is tool located in ProgramFiles/Utilities/curvature_mode_toolbox that can be used to visualize the way a certain backbone specification looks depending on the value of the internal configurtion variables.
+
+The x axis of of the output plot corresponds to the value of $\alpha$
+
+## Table of Contents
 - [Contents](#contents)
 - [Parameters Overview](#parameters-overview)
 - [Usage Examples](#usage-examples)
@@ -41,6 +46,7 @@ snakeshape = {@discrete_joint_1;@discrete_joint_2};
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
 ![IMG: Discrete Joint Example](images/BackboneExamples/backboneExDiscJoint.png)
+
 #### from general curvature
 triangle wave
 ```matlab
@@ -49,6 +55,7 @@ snakeshape = @curv_triangle_wave_one_period;
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
 ![IMG: Triangle Wave Example](images/BackboneExamples/backboneExTriangle.png)
+
 ### paramvalues
 ```matlab
 snakeshape = {@constant_curvature_1;@constant_curvature_2};
@@ -56,6 +63,7 @@ snakeshape = {@constant_curvature_1;@constant_curvature_2};
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
 ![IMG: -3 to 3 Example](images/BackboneExamples/backboneExParam3.png)
+
 ```matlab
 snakeshape = {@constant_curvature_1;@constant_curvature_2};
 [x,y] = ndgrid([-2*pi,-pi,0,pi,2*pi]);
@@ -64,12 +72,14 @@ xticklabels({'-2\pi','-\pi','0','\pi','2\pi'})
 yticklabels({'-2\pi','-\pi','0','\pi','2\pi'})
 ```
 ![IMG: -2pi to 2pi Example](images/BackboneExamples/backboneExParamPi.png)
+
 ```matlab
 snakeshape = {@constant_curvature_1;@constant_curvature_2};
 [x,y] = ndgrid([-1,1]);
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
 ![IMG: -1 to 1 Example](images/BackboneExamples/backboneExParam1.png)
+
 ### orientation
 midpoint-tangent (default)
 ```matlab
@@ -78,6 +88,7 @@ snakeshape = {@serpenoid_1;@serpenoid_2};
 illustrate_backbone_shapespace(snakeshape,{x;y},'midpoint-tangent')
 ```
 ![IMG: Midpoint Tangent Example](images/BackboneExamples/backboneExMidTan.png)
+
 center of mass and mean orientation
 ```matlab
 snakeshape = {@serpenoid_1;@serpenoid_2};
@@ -85,6 +96,7 @@ snakeshape = {@serpenoid_1;@serpenoid_2};
 illustrate_backbone_shapespace(snakeshape,{x;y},'com-mean')
 ```
 ![IMG: Center of Mass / Mean Orientation Example](images/BackboneExamples/backboneExComMean.png)
+
 calculated from system
 *Note: for this example, you need to first run SysPlotter with this system. The display name for this system is "Viscous swimmer: Serpenoid".*
 ```matlab
@@ -93,6 +105,7 @@ snakeshape = {@serpenoid_1;@serpenoid_2};
 illustrate_backbone_shapespace(snakeshape,{x;y},'serpenoid_lowRe')
 ```
 ![IMG: Calculated From System Example](images/BackboneExamples/backboneExFromSys.png)
+
 ### plotnum
 When comparing multiple figures, specify different plotnum values for each so they don't get overwritten.
 ```matlab
