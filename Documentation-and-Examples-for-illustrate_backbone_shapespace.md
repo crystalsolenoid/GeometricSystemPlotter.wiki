@@ -23,7 +23,8 @@ snakeshape = {@constant_curvature_1;@constant_curvature_2};
 [x,y] = ndgrid([-1, 1]);
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
-![alt text](https://github.com/crystalsolenoid/GeometricSystemPlotter/blob/patch-1/Wiki/illustrateShapespace/ex1.jpg)
+Result:
+![Constant Curvature Example](/images/BackboneExamples/backboneExConstCurv.jpg)
 
 discrete joint
 ```matlab
@@ -48,6 +49,8 @@ illustrate_backbone_shapespace(snakeshape,{x;y})
 snakeshape = {@constant_curvature_1;@constant_curvature_2};
 [x,y] = ndgrid([-2*pi,-pi,0,pi,2*pi]);
 illustrate_backbone_shapespace(snakeshape,{x;y})
+xticklabels({'-2\pi','-\pi','0','\pi','2\pi'})
+yticklabels({'-2\pi','-\pi','0','\pi','2\pi'})
 ```
 ```matlab
 snakeshape = {@constant_curvature_1;@constant_curvature_2};
