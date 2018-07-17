@@ -24,7 +24,7 @@ snakeshape = {@constant_curvature_1;@constant_curvature_2};
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
 Result:
-![Constant Curvature Example](/images/BackboneExamples/backboneExConstCurv.jpg)
+![Constant Curvature Example](images/BackboneExamples/backboneExConstCurv.jpg)
 
 discrete joint
 ```matlab
