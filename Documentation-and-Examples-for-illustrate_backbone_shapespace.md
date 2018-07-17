@@ -1,12 +1,11 @@
 ## Contents
+- [Contents](#contents)
 - [Parameters Overview](#parameters-overview)
 - [Usage Examples](#usage-examples)
-  * [``curvdef``](#--curvdef--)
-    + [from curvature bases](#from-curvature-bases)
-    + [from general curvature](#from-general-curvature)
-  * [``paramvalues``](#--paramvalues--)
-  * [``orientation``](#--orientation--)
-  * [``plotnum``](#--plotnum--)
+  * [curvdef](#curvdef)
+  * [paramvalues](#paramvalues)
+  * [orientation](#orientation)
+  * [plotnum](#plotnum)
 
 ## Parameters Overview
 ``illustrate_backbone_shapespace(curvdef,paramvalues,orientation,plotnum)``
@@ -25,7 +24,7 @@
 
 ## Usage Examples
 
-### ``curvdef``
+### curvdef
 #### from curvature bases
 constant curvature
 ```matlab
@@ -50,7 +49,7 @@ snakeshape = @curv_triangle_wave_one_period;
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
 ![IMG: Triangle Wave Example](images/BackboneExamples/backboneExTriangle.png)
-### ``paramvalues``
+### paramvalues
 ```matlab
 snakeshape = {@constant_curvature_1;@constant_curvature_2};
 [x,y] = ndgrid([-3,-1,1,3]);
@@ -71,7 +70,7 @@ snakeshape = {@constant_curvature_1;@constant_curvature_2};
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
 ![IMG: -1 to 1 Example](images/BackboneExamples/backboneExParam1.png)
-### ``orientation``
+### orientation
 midpoint-tangent (default)
 ```matlab
 snakeshape = {@serpenoid_1;@serpenoid_2};
@@ -94,7 +93,7 @@ snakeshape = {@serpenoid_1;@serpenoid_2};
 illustrate_backbone_shapespace(snakeshape,{x;y},'serpenoid_lowRe')
 ```
 ![IMG: Calculated From System Example](images/BackboneExamples/backboneExFromSys.png)
-### ``plotnum``
+### plotnum
 When comparing multiple figures, specify different plotnum values for each so they don't get overwritten.
 ```matlab
 snakeshape = {@serpenoid_1;@serpenoid_2};
