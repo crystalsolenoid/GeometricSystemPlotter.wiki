@@ -4,7 +4,6 @@ The function illustrate_backbone_shapespace.m is tool located in ProgramFiles/Ut
 The x axis of of the output plot corresponds to the value of $\alpha$
 
 ## Table of Contents
-- [Contents](#contents)
 - [Parameters Overview](#parameters-overview)
 - [Usage Examples](#usage-examples)
   * [curvdef](#curvdef)
