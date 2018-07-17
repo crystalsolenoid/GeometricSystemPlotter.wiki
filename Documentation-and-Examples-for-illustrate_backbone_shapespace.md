@@ -1,3 +1,13 @@
+## Contents
+- [Parameters Overview](#parameters-overview)
+- [Usage Examples](#usage-examples)
+  * [``curvdef``](#--curvdef--)
+    + [from curvature bases](#from-curvature-bases)
+    + [from general curvature](#from-general-curvature)
+  * [``paramvalues``](#--paramvalues--)
+  * [``orientation``](#--orientation--)
+  * [``plotnum``](#--plotnum--)
+
 ## Parameters Overview
 ``illustrate_backbone_shapespace(curvdef,paramvalues,orientation,plotnum)``
 - ``curvdef`` is either:
