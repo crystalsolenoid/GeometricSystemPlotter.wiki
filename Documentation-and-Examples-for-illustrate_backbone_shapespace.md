@@ -1,5 +1,4 @@
 ## Contents
-- [Contents](#contents)
 - [Parameters Overview](#parameters-overview)
 - [Usage Examples](#usage-examples)
   * [curvdef](#curvdef)
