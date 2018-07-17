@@ -1,7 +1,7 @@
 ## Introduction
 The function illustrate_backbone_shapespace.m is tool located in ProgramFiles/Utilities/curvature_mode_toolbox that can be used to visualize the way a certain backbone specification looks depending on the value of the internal configurtion variables.
 
-The x axis of of the output plot corresponds to the value of $\alpha$
+The x axis of of the output plot corresponds to the value of &alpha;<sub>1</sub> and the y axis corresponds to the value of &alpha;<sub>2</sub>.
 
 ## Table of Contents
 - [Parameters Overview](#parameters-overview)
