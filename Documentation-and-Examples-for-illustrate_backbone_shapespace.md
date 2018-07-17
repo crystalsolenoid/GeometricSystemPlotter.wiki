@@ -23,7 +23,7 @@ snakeshape = {@constant_curvature_1;@constant_curvature_2};
 [x,y] = ndgrid([-1, 1]);
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
-![Constant Curvature Example](images/BackboneExamples/backboneExConstCurv.jpg)
+![IMG: Constant Curvature Example](images/BackboneExamples/backboneExConstCurv.png)
 
 discrete joint
 ```matlab
@@ -31,6 +31,7 @@ snakeshape = {@discrete_joint_1;@discrete_joint_2};
 [x,y] = ndgrid([-1, 1]);
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
+![IMG: Discrete Joint Example](images/BackboneExamples/backboneExDiscJoint.png)
 #### from general curvature
 triangle wave
 ```matlab
@@ -38,12 +39,14 @@ snakeshape = @curv_triangle_wave_one_period;
 [x,y] = ndgrid([-1, 1]);
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
+![IMG: Triangle Wave Example](images/BackboneExamples/backboneExTriangle.png)
 ### ``paramvalues``
 ```matlab
 snakeshape = {@constant_curvature_1;@constant_curvature_2};
 [x,y] = ndgrid([-3,-1,1,3]);
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
+![IMG: -3 to 3 Example](images/BackboneExamples/backboneExParam3.png)
 ```matlab
 snakeshape = {@constant_curvature_1;@constant_curvature_2};
 [x,y] = ndgrid([-2*pi,-pi,0,pi,2*pi]);
@@ -51,11 +54,13 @@ illustrate_backbone_shapespace(snakeshape,{x;y})
 xticklabels({'-2\pi','-\pi','0','\pi','2\pi'})
 yticklabels({'-2\pi','-\pi','0','\pi','2\pi'})
 ```
+![IMG: -2pi to 2pi Example](images/BackboneExamples/backboneExParamPi.png)
 ```matlab
 snakeshape = {@constant_curvature_1;@constant_curvature_2};
 [x,y] = ndgrid([-1,1]);
 illustrate_backbone_shapespace(snakeshape,{x;y})
 ```
+![IMG: -1 to 1 Example](images/BackboneExamples/backboneExParam1.png)
 ### ``orientation``
 midpoint-tangent (default)
 ```matlab
@@ -63,12 +68,14 @@ snakeshape = {@serpenoid_1;@serpenoid_2};
 [x,y] = ndgrid([-4,-2,0,2,4]);
 illustrate_backbone_shapespace(snakeshape,{x;y},'midpoint-tangent')
 ```
+![IMG: Midpoint Tangent Example](images/BackboneExamples/backboneExMidTan.png)
 center of mass and mean orientation
 ```matlab
 snakeshape = {@serpenoid_1;@serpenoid_2};
 [x,y] = ndgrid([-4,-2,0,2,4]);
 illustrate_backbone_shapespace(snakeshape,{x;y},'com-mean')
 ```
+![IMG: Center of Mass / Mean Orientation Example](images/BackboneExamples/backboneExComMean.png)
 calculated from system
 *Note: for this example, you need to first run SysPlotter with this system. The display name for this system is "Viscous swimmer: Serpenoid".*
 ```matlab
@@ -76,6 +83,7 @@ snakeshape = {@serpenoid_1;@serpenoid_2};
 [x,y] = ndgrid([-4,-2,0,2,4]);
 illustrate_backbone_shapespace(snakeshape,{x;y},'serpenoid_lowRe')
 ```
+![IMG: Calculated From System Example](images/BackboneExamples/backboneExFromSys.png)
 ### ``plotnum``
 When comparing multiple figures, specify different plotnum values for each so they don't get overwritten.
 ```matlab
