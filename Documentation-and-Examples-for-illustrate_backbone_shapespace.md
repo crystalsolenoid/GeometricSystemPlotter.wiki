@@ -10,6 +10,7 @@ The x axis of of the output plot corresponds to the value of &alpha;<sub>1</sub>
   * [paramvalues](#paramvalues)
   * [orientation](#orientation)
   * [plotnum](#plotnum)
+- [Related Pages](#related-pages)
 
 ## Parameters Overview
 ``illustrate_backbone_shapespace(curvdef,paramvalues,orientation,plotnum)``
@@ -114,3 +115,6 @@ illustrate_backbone_shapespace(snakeshape,{x;y},'midpoint-tangent',1)
 illustrate_backbone_shapespace(snakeshape,{x;y},'com-mean',2)
 illustrate_backbone_shapespace(snakeshape,{x;y},'serpenoid_lowRe',3)
 ```
+
+## Related Pages
+- [[Overlaying Shapespace Plots]]
